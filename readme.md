@@ -53,6 +53,12 @@ the subtitles in the original language and the subtitles of the translation.
 
 [https://github.com/andrew2020wit/af-video-player-v2](https://github.com/andrew2020wit/af-video-player-v2)
 
+## Simple Video Cutter
+
+A minimal desktop application that cuts a fragment out of a video.
+
+[https://github.com/andrew2020wit/simple-video-cutter](https://github.com/andrew2020wit/simple-video-cutter)
+
 ## AF Armageddon
 
 A mod for Total War: Warhammer III
