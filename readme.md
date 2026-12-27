@@ -14,7 +14,7 @@ Now it is an extension with several features that I use from time to time.
 
 A web application for reading books in foreign languages.
 
-- [Source code](https://github.com/andrew2020wit/foreign-reader)
+- [Repository](https://github.com/andrew2020wit/foreign-reader)
 
 ### JSON Book Creator
 
@@ -58,6 +58,21 @@ the subtitles in the original language and the subtitles of the translation.
 A minimal desktop application that cuts a fragment out of a video.
 
 [https://github.com/andrew2020wit/simple-video-cutter](https://github.com/andrew2020wit/simple-video-cutter)
+
+## AF Note Tree
+
+A desktop application for text notes organized as a tree, where each note is itself a tree of short text lines.
+Notes are stored as plain text files with git history.
+
+- [Releases](https://github.com/andrew2020wit/af-note-tree/releases)
+- [Source code](https://github.com/andrew2020wit/af-note-tree)
+
+## AF Keyboard Switcher
+
+A small Windows 11 application that fixes text typed in the wrong keyboard layout.
+
+- [Releases](https://github.com/andrew2020wit/af-keyboard-switcher/releases)
+- [Source code](https://github.com/andrew2020wit/af-keyboard-switcher)
 
 ## AF Armageddon
 
