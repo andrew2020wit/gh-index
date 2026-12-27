@@ -1,12 +1,13 @@
-# Project list
+# Projects
+
+A list of my main projects with short descriptions and links.
 
 ## YouTube extension
 
-A YouTube extension that was originally created for exporting subtitles to a text file,
-but over time its functionality has changed somewhat.
-Now it is an extension with several features that I use from time to time.
+A browser extension for YouTube: saves transcripts to a text file, opens them in a new tab,
+controls the playback speed and copies clean video links.
 
-- [addons.mozilla.org](https://addons.mozilla.org/ru/firefox/addon/youtube-transcript-to-text/)
+- [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/youtube-transcript-to-text/)
 - [Chrome Web Store](https://chromewebstore.google.com/detail/save-youtube-transcript-a/cmahblfkoacaigpfdefeoapecbccogoo)
 - [Source code](https://github.com/andrew2020wit/youtube-transcript-to-text)
 
@@ -14,6 +15,7 @@ Now it is an extension with several features that I use from time to time.
 
 A web application for reading books in foreign languages.
 
+- [Web app](https://andrew2020wit.github.io/foreign-reader/)
 - [Repository](https://github.com/andrew2020wit/foreign-reader)
 
 ### JSON Book Creator
@@ -46,18 +48,20 @@ A simple tool for personal backups.
 
 - [Source code](https://github.com/andrew2020wit/af-backup)
 
-## Video Player
+## AF Video Player
 
 A video player whose main feature is showing all subtitles at once in two columns:
 the subtitles in the original language and the subtitles of the translation.
 
-[https://github.com/andrew2020wit/af-video-player-v2](https://github.com/andrew2020wit/af-video-player-v2)
+- [Releases](https://github.com/andrew2020wit/af-video-player-v2/releases)
+- [Source code](https://github.com/andrew2020wit/af-video-player-v2)
 
 ## Simple Video Cutter
 
 A minimal desktop application that cuts a fragment out of a video.
 
-[https://github.com/andrew2020wit/simple-video-cutter](https://github.com/andrew2020wit/simple-video-cutter)
+- [Releases](https://github.com/andrew2020wit/simple-video-cutter/releases)
+- [Source code](https://github.com/andrew2020wit/simple-video-cutter)
 
 ## AF Note Tree
 
@@ -74,14 +78,24 @@ A small Windows 11 application that fixes text typed in the wrong keyboard layou
 - [Releases](https://github.com/andrew2020wit/af-keyboard-switcher/releases)
 - [Source code](https://github.com/andrew2020wit/af-keyboard-switcher)
 
-## AF Armageddon
-
-A mod for Total War: Warhammer III
-that increases the difficulty of the mid and late game.
+## Total War: Warhammer III mods
 
 - [Source code](https://github.com/andrew2020wit/total-war-mods)
 
-## KeyboardTrainer
+### AF Armageddon
+
+A mod that increases the difficulty of the mid and late game.
+
+- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3665832094)
+
+### AF Tweaker
+
+A campaign mod that automates routine work at the start of a turn: upgrading and constructing buildings,
+and spending skill points. It can also fuse unequipped magic items.
+
+- [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3831853119)
+
+## Keyboard Trainer
 
 A serverless Angular application for practicing touch typing.
 
