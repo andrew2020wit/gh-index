@@ -20,20 +20,21 @@ A web application for reading books in foreign languages.
 - [Video guide](https://www.youtube.com/watch?v=ZqPU60VUkP4)
 - [Repository](https://github.com/andrew2020wit/foreign-reader)
 
-## AF Keyboard Switcher
-
-A small Windows 11 application that fixes text typed in the wrong keyboard layout.
-
-- [Releases](https://github.com/andrew2020wit/af-keyboard-switcher/releases)
-- [Source code](https://github.com/andrew2020wit/af-keyboard-switcher)
-
 ## AF Video Player
 
 A video player whose main feature is showing all subtitles at once in two columns:
 the subtitles in the original language and the subtitles of the translation.
 
 - [Releases](https://github.com/andrew2020wit/af-video-player-v2/releases)
+- [Video guide](https://youtu.be/M10SlJxVL7Y)
 - [Source code](https://github.com/andrew2020wit/af-video-player-v2)
+
+## AF Keyboard Switcher
+
+A small Windows 11 application that fixes text typed in the wrong keyboard layout.
+
+- [Releases](https://github.com/andrew2020wit/af-keyboard-switcher/releases)
+- [Source code](https://github.com/andrew2020wit/af-keyboard-switcher)
 
 ## AF Backup
 
