@@ -32,7 +32,19 @@ One or two sentences: what it is and what it is for.
 - Call the repository link `Source code` only if the source code is really there, otherwise `Repository`.
   For example, `foreign-reader` has only documentation, books and dictionaries.
 - A project that belongs to another one is a `###` section under it, like the tools for Foreign Reader.
-- Put a new entry next to similar projects, or at the end if there are none.
+
+## Project order
+
+Each rule applies only among the projects that are equal by the rules above it:
+
+1. Projects pinned in the GitHub profile go first.
+2. Projects with a video guide go above projects without one.
+3. Recently changed projects go higher, by the date of the last commit in the default branch.
+
+- The `###` sections stay inside their project and follow the same order there.
+- An entry with several repositories takes the date of the latest one. Projects that share a repository take
+  the date of the last commit about the project itself.
+- Moving an entry by these rules does not need the consent of the user.
 
 ## Workflow
 
