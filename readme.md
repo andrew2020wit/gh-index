@@ -9,6 +9,7 @@ controls the playback speed and copies clean video links.
 
 - [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/youtube-transcript-to-text/)
 - [Chrome Web Store](https://chromewebstore.google.com/detail/save-youtube-transcript-a/cmahblfkoacaigpfdefeoapecbccogoo)
+- [Video guide](https://youtu.be/RwXXs4qe3pQ)
 - [Source code](https://github.com/andrew2020wit/youtube-transcript-to-text)
 
 ## Foreign Reader
@@ -16,14 +17,8 @@ controls the playback speed and copies clean video links.
 A web application for reading books in foreign languages.
 
 - [Web app](https://andrew2020wit.github.io/foreign-reader/)
+- [Video guide](https://www.youtube.com/watch?v=ZqPU60VUkP4)
 - [Repository](https://github.com/andrew2020wit/foreign-reader)
-
-### JSON Book Creator
-
-A browser app for creating books in the JSON Book format used by Foreign Reader.
-
-- [Web app](https://andrew2020wit.github.io/af-json-book-creator/)
-- [Source code](https://github.com/andrew2020wit/af-json-book-creator)
 
 ### Converting the Cambridge Dictionary from MDX to JSON
 
@@ -69,6 +64,7 @@ A desktop application for text notes organized as a tree, where each note is its
 Notes are stored as plain text files with git history.
 
 - [Releases](https://github.com/andrew2020wit/af-note-tree/releases)
+- [Video guide](https://github.com/andrew2020wit/af-note-tree/blob/main/docs/video-guide.mp4)
 - [Source code](https://github.com/andrew2020wit/af-note-tree)
 
 ## AF Keyboard Switcher
