@@ -20,23 +20,6 @@ A web application for reading books in foreign languages.
 - [Video guide](https://www.youtube.com/watch?v=ZqPU60VUkP4)
 - [Repository](https://github.com/andrew2020wit/foreign-reader)
 
-### JSON Book utilities
-
-- [json-book-utils](https://github.com/andrew2020wit/json-book-utils)
-- [srt-to-json-book](https://github.com/andrew2020wit/srt-to-json-book)
-
-### Converting EPUB files to JSON books for Foreign Reader
-
-- [Source code](https://github.com/andrew2020wit/epub-to-json-for-fr)
-
-### Converting the Cambridge Dictionary from MDX to JSON
-
-- [Source code](https://github.com/andrew2020wit/cald-mdx-to-json)
-
-### Converting Lingvo dictionaries from DSL to JSON
-
-- [Source code](https://github.com/andrew2020wit/dsl-dictionary-parser)
-
 ## AF Keyboard Switcher
 
 A small Windows 11 application that fixes text typed in the wrong keyboard layout.

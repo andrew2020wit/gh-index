@@ -31,7 +31,7 @@ One or two sentences: what it is and what it is for.
   if the same video is also available as a file.
 - Call the repository link `Source code` only if the source code is really there, otherwise `Repository`.
   For example, `foreign-reader` has only documentation, books and dictionaries.
-- A project that belongs to another one is a `###` section under it, like the tools for Foreign Reader.
+- A project that belongs to another one is a `###` section under it, like the Total War: Warhammer III mods.
 
 ## Project order
 
