@@ -20,6 +20,15 @@ A web application for reading books in foreign languages.
 - [Video guide](https://www.youtube.com/watch?v=ZqPU60VUkP4)
 - [Repository](https://github.com/andrew2020wit/foreign-reader)
 
+### JSON Book utilities
+
+- [json-book-utils](https://github.com/andrew2020wit/json-book-utils)
+- [srt-to-json-book](https://github.com/andrew2020wit/srt-to-json-book)
+
+### Converting EPUB files to JSON books for Foreign Reader
+
+- [Source code](https://github.com/andrew2020wit/epub-to-json-for-fr)
+
 ### Converting the Cambridge Dictionary from MDX to JSON
 
 - [Source code](https://github.com/andrew2020wit/cald-mdx-to-json)
@@ -28,20 +37,12 @@ A web application for reading books in foreign languages.
 
 - [Source code](https://github.com/andrew2020wit/dsl-dictionary-parser)
 
-### Converting EPUB files to JSON books for Foreign Reader
+## AF Keyboard Switcher
 
-- [Source code](https://github.com/andrew2020wit/epub-to-json-for-fr)
+A small Windows 11 application that fixes text typed in the wrong keyboard layout.
 
-### JSON Book utilities
-
-- [json-book-utils](https://github.com/andrew2020wit/json-book-utils)
-- [srt-to-json-book](https://github.com/andrew2020wit/srt-to-json-book)
-
-## AF Backup
-
-A simple tool for personal backups.
-
-- [Source code](https://github.com/andrew2020wit/af-backup)
+- [Releases](https://github.com/andrew2020wit/af-keyboard-switcher/releases)
+- [Source code](https://github.com/andrew2020wit/af-keyboard-switcher)
 
 ## AF Video Player
 
@@ -51,12 +52,11 @@ the subtitles in the original language and the subtitles of the translation.
 - [Releases](https://github.com/andrew2020wit/af-video-player-v2/releases)
 - [Source code](https://github.com/andrew2020wit/af-video-player-v2)
 
-## Simple Video Cutter
+## AF Backup
 
-A minimal desktop application that cuts a fragment out of a video.
+A simple tool for personal backups.
 
-- [Releases](https://github.com/andrew2020wit/simple-video-cutter/releases)
-- [Source code](https://github.com/andrew2020wit/simple-video-cutter)
+- [Source code](https://github.com/andrew2020wit/af-backup)
 
 ## AF Note Tree
 
@@ -66,13 +66,6 @@ Notes are stored as plain text files with git history.
 - [Releases](https://github.com/andrew2020wit/af-note-tree/releases)
 - [Video guide](https://github.com/andrew2020wit/af-note-tree/blob/main/docs/video-guide.mp4)
 - [Source code](https://github.com/andrew2020wit/af-note-tree)
-
-## AF Keyboard Switcher
-
-A small Windows 11 application that fixes text typed in the wrong keyboard layout.
-
-- [Releases](https://github.com/andrew2020wit/af-keyboard-switcher/releases)
-- [Source code](https://github.com/andrew2020wit/af-keyboard-switcher)
 
 ## Total War: Warhammer III mods
 
@@ -91,10 +84,16 @@ and spending skill points. It can also fuse unequipped magic items.
 
 - [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3831853119)
 
+## Simple Video Cutter
+
+A minimal desktop application that cuts a fragment out of a video.
+
+- [Releases](https://github.com/andrew2020wit/simple-video-cutter/releases)
+- [Source code](https://github.com/andrew2020wit/simple-video-cutter)
+
 ## Keyboard Trainer
 
 A serverless Angular application for practicing touch typing.
 
 - [Web app](https://andrew2020wit.github.io/keyboard-trainer/)
 - [Source code](https://github.com/andrew2020wit/keyboard-trainer)
-
