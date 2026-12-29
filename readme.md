@@ -2,7 +2,7 @@
 
 A list of my main projects with short descriptions and links.
 
-## YouTube extension
+## AF Tweaker for YouTube
 
 A browser extension for YouTube: saves transcripts to a text file, opens them in a new tab,
 controls the playback speed and copies clean video links.
@@ -10,7 +10,7 @@ controls the playback speed and copies clean video links.
 - [Firefox Add-ons](https://addons.mozilla.org/firefox/addon/youtube-transcript-to-text/)
 - [Chrome Web Store](https://chromewebstore.google.com/detail/save-youtube-transcript-a/cmahblfkoacaigpfdefeoapecbccogoo)
 - [Video guide](https://youtu.be/RwXXs4qe3pQ)
-- [Source code](https://github.com/andrew2020wit/youtube-transcript-to-text)
+- [Source code](https://github.com/andrew2020wit/af-tweaker-for-youtube)
 
 ## Foreign Reader
 
