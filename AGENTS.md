@@ -20,12 +20,15 @@ One or two sentences: what it is and what it is for.
 
 - [Web app](https://...)
 - [Releases](https://github.com/andrew2020wit/<repo>/releases)
+- [Video guide](https://...)
 - [Source code](https://github.com/andrew2020wit/<repo>)
 ```
 
 - Write in simple English. Describe the purpose, not the implementation.
 - Include only the links that exist, in this order: where to use or install the project (web app, store, releases),
-  then the repository.
+  then the video, then the repository.
+- Add the video link if the readme or the user guide of the project has one. Prefer the English video, and YouTube
+  if the same video is also available as a file.
 - Call the repository link `Source code` only if the source code is really there, otherwise `Repository`.
   For example, `foreign-reader` has only documentation, books and dictionaries.
 - A project that belongs to another one is a `###` section under it, like the tools for Foreign Reader.
