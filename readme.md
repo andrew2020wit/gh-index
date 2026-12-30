@@ -44,7 +44,8 @@ A simple tool for personal backups.
 
 ## Simple Video Cutter
 
-A minimal desktop application that cuts a fragment out of a video.
+A minimal desktop application that cuts a fragment out of a video without re-encoding. It can also save only a part
+of the picture or export the audio.
 
 - [Releases](https://github.com/andrew2020wit/simple-video-cutter/releases)
 - [Video guide](https://youtu.be/8qeDMrb2SP8)
