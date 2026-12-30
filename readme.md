@@ -12,14 +12,6 @@ copies clean video links, and adds handy controls to Shorts and the home page.
 - [Video guide](https://youtu.be/RwXXs4qe3pQ)
 - [Source code](https://github.com/andrew2020wit/af-tweaker-for-youtube)
 
-## Foreign Reader
-
-A web application for reading books in foreign languages.
-
-- [Web app](https://andrew2020wit.github.io/foreign-reader/)
-- [Video guide](https://www.youtube.com/watch?v=ZqPU60VUkP4)
-- [Repository](https://github.com/andrew2020wit/foreign-reader)
-
 ## AF Video Player
 
 A video player whose main feature is showing all subtitles at once in two columns:
@@ -28,6 +20,14 @@ the subtitles in the original language and the subtitles of the translation.
 - [Releases](https://github.com/andrew2020wit/af-video-player-v2/releases)
 - [Video guide](https://youtu.be/M10SlJxVL7Y)
 - [Source code](https://github.com/andrew2020wit/af-video-player-v2)
+
+## Foreign Reader
+
+A web application for reading books in foreign languages.
+
+- [Web app](https://andrew2020wit.github.io/foreign-reader/)
+- [Video guide](https://www.youtube.com/watch?v=ZqPU60VUkP4)
+- [Repository](https://github.com/andrew2020wit/foreign-reader)
 
 ## AF Keyboard Switcher
 
@@ -41,6 +41,14 @@ A small Windows 11 application that fixes text typed in the wrong keyboard layou
 A simple tool for personal backups.
 
 - [Source code](https://github.com/andrew2020wit/af-backup)
+
+## Simple Video Cutter
+
+A minimal desktop application that cuts a fragment out of a video.
+
+- [Releases](https://github.com/andrew2020wit/simple-video-cutter/releases)
+- [Video guide](https://youtu.be/8qeDMrb2SP8)
+- [Source code](https://github.com/andrew2020wit/simple-video-cutter)
 
 ## AF Note Tree
 
@@ -67,13 +75,6 @@ A campaign mod that automates routine work at the start of a turn: upgrading and
 and spending skill points. It can also fuse unequipped magic items.
 
 - [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3831853119)
-
-## Simple Video Cutter
-
-A minimal desktop application that cuts a fragment out of a video.
-
-- [Releases](https://github.com/andrew2020wit/simple-video-cutter/releases)
-- [Source code](https://github.com/andrew2020wit/simple-video-cutter)
 
 ## Keyboard Trainer
 
